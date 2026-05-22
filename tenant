@@ -1,0 +1,6 @@
+cd tenant
+git init
+git add .
+git commit -m "Initial commit - Tenant full-stack app"
+git remote add origin https://github.com/YOUR_USERNAME/tenant.git
+git push -u origin main
